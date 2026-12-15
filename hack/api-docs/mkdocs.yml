@@ -165,6 +165,7 @@ nav:
       - Scaleway: provider/scaleway.md
       - Secret Server: provider/secretserver.md
       - senhasegura DevOps Secrets Management (DSM): provider/senhasegura-dsm.md
+      - Terraform / OpenTofu State: provider/terraform-state.md
       - Volcengine: provider/volcengine.md
       - Webhook: provider/webhook.md
       - Yandex Certificate Manager: provider/yandex-certificate-manager.md
